@@ -1,0 +1,13 @@
+98% do código de um programador veterano foi escrito por IA nos últimos seis meses. E ele diz que nunca trabalhou tanto.
+
+O cara é o Simon Willison, 27 anos de profissão. Ele contou isso no podcast do Lenny Rachitsky, e o post sobre o episódio passou de 150 mil visualizações no X.
+
+Parece contraditório, né? Não é. A IA faz o pesado, mas alguém precisa dizer o que fazer, conferir o que saiu e corrigir a rota quando ela erra. Isso cansa a cabeça mesmo.
+
+Agora pensa no grupo da sua empresa. Alguém assina uma IA, pergunta "quem configura?" e a mensagem fica lá, visualizada por todo mundo. O Júnior até tenta na sexta. Na segunda ele já voltou pra planilha.
+
+Não é preguiça de ninguém. É que IA não se pilota sozinha, e o seu time já tem trabalho de sobra.
+
+É aí que a Kraken entra. A gente entende onde o dia de vocês trava, constrói o agente, a automação ou o sistema, e continua de olho depois que tá rodando. Seu time fica com o resultado, não com mais uma tarefa.
+
+Quer alguém no volante? Manda PILOTO no direct.
