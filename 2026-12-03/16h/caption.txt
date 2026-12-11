@@ -1,0 +1,15 @@
+Ficou trancada do lado de fora de casa, tarde da noite. O primeiro chaveiro pediu 200 dólares.
+
+Isso aconteceu com uma pesquisadora de IA que contou a história no X. Meio brava consigo mesma (palavras dela), ela fez uma coisa que só quem vive mexendo com IA faria: soltou um monte de agentes pra mandar mensagem pra cinco chaveiros ao mesmo tempo e fazer eles disputarem o serviço. Segundo ela, no fim pagou 50.
+
+O post passou de 1,6 milhão de visualizações e virou briga. Uma parte achou genial. A outra ficou do lado do chaveiro. Sinceramente, a gente ficou meio dividido também.
+
+Mas tira o chaveiro da história e coloca a sua empresa.
+
+São 22h47 e chega um "oi, tem? quanto fica?". Pode ser o cliente digitando. Pode ser um agente mandando a mesma pergunta pra você e pra mais quatro concorrentes. Você vê amanhã às 9h, toma um café e responde. Só que um deles respondeu em um minuto. Adivinha quem fechou.
+
+Ninguém aguenta ficar acordado esperando mensagem. E nem precisa.
+
+A Kraken constrói o agente que responde orçamento na hora, com a sua tabela de preço e as suas regras. Ele sabe quando passar a conversa pra alguém do time e não sai dando desconto pra ganhar no grito.
+
+Quer ser o primeiro a responder? Manda PRIMEIRO no direct.
