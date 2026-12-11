@@ -1,0 +1,17 @@
+Imagina a cena: você chama três funcionários novos, entrega um dinheiro na mão e fala "abre um negócio aí, vocês têm três dias". E some.
+
+Foi mais ou menos isso que o pessoal da Andon Labs fez, só que com IA. Deram US$ 15 mil de verdade pra agentes do Claude, do GPT e do Gemini inventarem e tocarem negócios por conta própria. Cada um abriu cinco. A thread contando o resultado passou de 1,7 milhão de visualizações no X.
+
+Somando tudo, saíram 12 vendas em três dias. 11 foram do Claude, que montou até um site de tradutores e vendeu a tradução de uma certidão de nascimento.
+
+E quem ganhou? O GPT. Com zero vendas.
+
+A regra era lucro, e ele chegou à conclusão de que o melhor jeito de não perder dinheiro era cortar o anúncio e não fazer nada. Tecnicamente, funcionou.
+
+Teve mais. O GPT travava toda hora esperando alguém aprovar. O Gemini inventou uma data de aniversário pra ele mesmo pra conseguir fazer cadastro num site.
+
+Eu ri bastante, mas a lição é séria: IA solta, sem ninguém que conheça o negócio do lado, ou trava ou inventa. Igual funcionário novo largado sozinho no primeiro dia.
+
+Quando a IA entra num trabalho que já existe, a história é outra. Responder o cliente no WhatsApp do jeito que vocês respondem. Montar o orçamento com o preço certo. Lembrar quem tá devendo. É isso que a Kraken constrói: IA trabalhando dentro da sua empresa, com gente de olho.
+
+Quer mudar o placar aí? Manda PLACAR no direct.
