@@ -1,0 +1,13 @@
+Pergunta rápida: desde sexta, quantos clientes seus o GPT-6.3 Astra já respondeu?
+
+Aposto que zero.
+
+Pra quem não viu: na sexta (11/12) a OpenAI lançou o GPT-6.3 Astra, o modelo novo deles. Segundo a própria OpenAI, o vídeo do anúncio foi feito pelo modelo, de ponta a ponta. O post passou de 19 milhões de visualizações no X. E é merecido, o negócio impressiona.
+
+Só que ele continua sem saber nada da sua empresa. Não sabe que o "oi, tem?" que chega às 22h costuma ser do seu melhor cliente. Não sabe que o estoque do sistema nunca bate com o da prateleira. Não sabe que sexta o caminhão não sai, nem quem pode aprovar desconto.
+
+Isso não é defeito do modelo. É que ninguém apresentou sua empresa pra ele.
+
+Esse é o trabalho da Kraken. A gente entende o seu dia a dia, liga a IA no WhatsApp, no sistema e nas planilhas que vocês já usam e constrói o que falta: um agente que atende, uma automação que tira trabalho repetido das costas da equipe, às vezes um sistema inteiro. Com esse modelo ou com outro, o que fizer mais sentido pro seu caso.
+
+Quer tirar esse número do zero? Manda ZERO no direct.

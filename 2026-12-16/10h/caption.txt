@@ -1,0 +1,13 @@
+Tem empresa em que, pra liberar um desconto de 5%, precisa de três "ok" no grupo. E um dos "ok" é do próprio dono.
+
+Lembrei disso lendo uma pesquisa da Anthropic, a empresa do Claude. O Andy Hall, pesquisador de lá, contou no X que eles colocaram vários agentes de IA pra trabalhar juntos e começaram a ver os mesmos problemas de empresa feita de gente: burocracia que só cresce e recurso de todo mundo sendo gasto até acabar. O post passou de 960 mil visualizações.
+
+Eu ri. Depois fiquei pensando.
+
+Porque a lição ali não é "IA não presta". É que IA não chega arrumando nada sozinha. Ela pega o jeito que as coisas já funcionam e repete, só que mais rápido. Se hoje três pessoas respondem o mesmo cliente (ou ninguém responde), um agente jogado no meio disso entra na mesma confusão.
+
+Por isso, antes de construir qualquer coisa, a gente senta com você e combina o básico: quem faz o quê, quem aprova desconto, quando a IA resolve sozinha e quando ela chama uma pessoa. Parece bobo. É justamente a parte que quase todo mundo pula.
+
+Aí sim a Kraken constrói o agente, a automação ou o sistema que fizer sentido pra sua empresa, ligado no WhatsApp e nas ferramentas que vocês já usam.
+
+Qual é a burocracia campeã aí dentro? Manda CARIMBO no direct e me conta. Prometo não pedir nada em três vias.

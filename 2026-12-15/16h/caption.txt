@@ -1,0 +1,11 @@
+Toda empresa tem um sistema que foi comprado com muita empolgação e hoje ninguém abre. Às vezes é um CRM. Às vezes é um app de tarefas. Às vezes é aquele programa de estoque que o sobrinho indicou. Em duas semanas a equipe voltou pro WhatsApp e pra planilha, e a mensalidade continua caindo no cartão.
+
+Por isso uma notícia da OpenAI me chamou atenção. Eles mostraram um teste feito com a Mazda: agentes de IA desenharam e simularam peças de carro usando as ferramentas que os engenheiros da Mazda já usam. Ninguém teve que trocar de programa. Em umas 24 horas, testaram dezenas de formatos pra uma peça da frente do carro. O post passou de 1,2 milhão de visualizações no X.
+
+A parte do carro é impressionante. Mas o que eu queria que você guardasse é o "nas ferramentas que já usam".
+
+Porque é assim que IA dá certo em empresa de qualquer tamanho: ela vai até onde o trabalho acontece. Na sua empresa, isso é o WhatsApp, a planilha do financeiro, o sistema de pedidos, talvez um caderno no balcão. Não adianta nada a IA mais esperta do mundo dentro de um app novo que ninguém vai abrir.
+
+A Kraken constrói a IA que trabalha nesses lugares. Responde o cliente no WhatsApp, puxa o preço do sistema, atualiza a planilha. Sua equipe continua fazendo do jeito que já sabe, só que com bem menos trabalho repetido.
+
+Manda MAZDA no direct e me conta quais programas vocês usam aí. Prometo não tentar te vender um carro.

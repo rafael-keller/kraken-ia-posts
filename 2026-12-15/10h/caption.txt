@@ -1,0 +1,13 @@
+Sabe aquele funcionário que chega de manhã, vê o que tá pendente e já vai resolvendo, sem você precisar mandar mensagem às 7h? Pois é. Eu também nunca tive um.
+
+Na semana passada a Anthropic, a empresa do Claude, liberou uma IA que promete ser isso. Chama Claude Duet. Ela fica de olho no seu e-mail e na sua agenda e pega tarefa sem esperar alguém pedir. O anúncio passou de 5 milhões de visualizações no X, o que diz bastante sobre quanta gente sonha com esse funcionário.
+
+Achei legal, de verdade. Mas fiquei pensando numa empresa pequena aqui do Brasil. Onde é que a tarefa fica?
+
+Fica no WhatsApp, com o "oi, tem?" que chegou às 22h14. Fica no orçamento que o cliente cobrou na terça e ninguém respondeu. Fica na planilha da comissão que só a Rose sabe mexer. E no vendedor que tá de férias até dia 5, com metade dos clientes no celular dele.
+
+Quase nada disso passa pelo e-mail. E agente nenhum pega tarefa que ele não enxerga.
+
+É aí que a gente entra. A Kraken constrói o agente pra sua empresa, ligado no WhatsApp, no sistema que vocês usam e nas regras da casa (inclusive aquelas que ninguém nunca escreveu). Aí sim ele pega a tarefa sozinho, porque sabe onde ela tá.
+
+Qual tarefa aí vive esperando alguém pegar? Manda TAREFA no direct que eu te conto como a gente faria.
