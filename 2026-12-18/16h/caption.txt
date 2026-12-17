@@ -1,0 +1,13 @@
+"Fizemos uma atualização marginal."
+
+Foi assim que o Dan Roberts, cientista da OpenAI, avisou no X, na terça (15/12), que o repositório de matemática deles tinha ganhado uma prova da conjectura de Beal. Um problema aberto há 33 anos, com prêmio de 1 milhão de dólares. Marginal, né?
+
+O post passou de 1 milhão de visualizações, e até o Sam Altman entrou na brincadeira: veio pela matemática, ficou pela escolha do adjetivo. A prova ainda vai ser conferida por outros matemáticos, com calma, que é como tem que ser.
+
+Mas a palavra ficou na minha cabeça. Toda empresa tem umas atualizações marginais esperando há anos. Coisa pequena, que ninguém para pra resolver porque sempre tem um incêndio maior. O "oi, tem?" das 22h que só recebe resposta de manhã. O orçamento que sai na terça seguinte, quando o cliente já fechou com outro. O pedido que chega no WhatsApp e alguém digita tudo de novo no sistema.
+
+Pra IA de hoje, isso é marginal mesmo. Pro seu caixa, não tem nada de marginal.
+
+A Kraken faz essas atualizações na sua empresa. Pode ser um agente que responde o cliente, uma automação que manda o orçamento, um sistema que leva o pedido direto pro lugar certo. Tudo feito sob medida, em cima do que vocês já usam.
+
+E aí, qual seria a atualização marginal da sua empresa? Manda MARGINAL no direct e me conta. Prometo não chamar de pequena.

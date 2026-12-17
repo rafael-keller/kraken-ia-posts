@@ -1,0 +1,15 @@
+Sábado, 22h07: "Oi, boa noite! Ainda tem aquela mesa de 6 lugares?"
+Segunda, 9h40: "Bom dia!! Tem sim, quer que eu separe?"
+Segunda, 9h52: "Ah, já comprei em outro lugar. Obrigado!"
+
+Se você tem loja, já viu essa conversa. Talvez essa semana mesmo.
+
+Enquanto isso, do outro lado do mundo, a Coreia do Sul começou na terça (15/12) a dar um agente de IA de graça pra população inteira, uns 52 milhões de pessoas. Funciona por ligação, por mensagem de texto, pela TV e pelo KakaoTalk, que é o WhatsApp de lá. No post de anúncio, o próprio governo dá o exemplo: a pessoa manda "reserva uma passagem de trem pra mim" e a IA resolve. A notícia passou de 1,7 milhão de visualizações no X.
+
+O que me chamou atenção nem foi o "de graça". Foi o lugar. Eles colocaram a IA onde as pessoas já conversam.
+
+Aqui esse lugar tem nome, né? WhatsApp. É lá que o cliente pergunta preço no sábado à noite, pede orçamento no domingo e, se ninguém responde, compra do concorrente na segunda cedo. Seu vendedor não tem culpa de estar dormindo. Mas o cliente também não vai esperar ele acordar.
+
+A Kraken constrói esse atendente pra sua empresa. Ele responde no WhatsApp a qualquer hora, consulta preço e estoque no seu sistema e passa a conversa pra alguém da equipe quando o assunto pede gente. Na segunda, o vendedor chega e a venda já tá andando.
+
+Manda TREM no direct. Por que trem? Porque se dá pra reservar passagem de trem por mensagem na Coreia, dá pra sua empresa responder "tem sim" no sábado à noite.
