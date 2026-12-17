@@ -1,0 +1,13 @@
+Tem gráfico que viraliza e a gente fica olhando sem entender muito bem o que ele tá dizendo. Esse aqui é mais fácil.
+
+Na terça (15/12), o Jean-Michel Lemieux, que trabalha na Shopify, postou um gráfico do time de engenharia de lá. A linha laranja é a quantidade de entregas de código, e ela sobe. A linha azul é a de incidentes a cada 10 mil entregas, e ela desce. Ele escreveu que passou 35 anos trabalhando com software sonhando com um gráfico desses. O post passou de 1,2 milhão de visualizações.
+
+O post em si nem fala de IA, e tem gente discutindo se o gráfico conta a história toda. Justo. Mas o que ficou comigo foi a ideia: dá pra aumentar o volume sem aumentar a bagunça.
+
+Agora pensa na sua empresa crescendo. Mais cliente chamando no WhatsApp, mais orçamento pra mandar, mais pedido pra lançar. Se cada um desses depende de alguém lembrar, copiar e conferir, o volume cresce e os erros crescem junto. O orçamento fica sem resposta. A conversa desce e ninguém sabe quem ia responder. O pedido é digitado duas vezes, e uma delas sai errada.
+
+Minha opinião: empresa não fica organizada porque o dono cobra mais. Fica quando o trabalho repetido passa a seguir uma regra, e alguém monta essa regra direito.
+
+É isso que a Kraken faz. A gente constrói o sistema, o agente ou a automação que segura o volume da sua empresa, com as regras da casa e alguém da equipe no controle.
+
+Sua empresa tá crescendo ou só tá ficando mais corrida? Escreve GRÁFICO aqui no direct que a gente troca uma ideia.
