@@ -1,0 +1,5 @@
+Staged 2026-12-24 (Thu) Trial Reel on 2026-12-21 (~20:15 São Paulo time). Generator: /workspace/stage_20261224/trial24.py (+ reelkit.py), importing /workspace/stage_20261220/common20.py (DM Serif Display, DM Sans, JetBrains Mono, Kalam — Portuguese accents verified visually). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only.
+
+trial — TRIAL REEL (Thu extra, shown first to non-followers): KHAKI (#e4e0c4) + OLIVE (#2f3b1c) + BERRY (#9b1d5a) + sticky-note yellow, spreadsheet-grid background, 15s no-face reel 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s, soft Gmaj9 ambient bed, mean ≈ -24 dB) + cover.png (frame at 2.4s) + caption.txt.
+  Hook: everyday owner pain — "A planilha que só a Cida entende." No news, no stats. Kraken fix: organized system the whole team can open. CTA keyword CIDA (+ follow @kraken_ia).
+  The Thu Dec 24 feed posts are not staged here yet.

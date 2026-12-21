@@ -9,3 +9,8 @@ Posts staged for Dec 22 (Tue), on 2026-12-20 (~09:56 São Paulo time). Generator
   Caption style: before/after provocation ("Lembra quando o papo era 'IA boa é coisa de empresa gigante...'?") -> Gemini Helium numbers -> cost of manual repetitive work contrast -> Kraken custom build -> CTA keyword CUSTO.
 
 GitHub push status: staged locally on box (/workspace/kraken-ia-posts/2026-12-22/); LAPKELLER was offline at staging time. Push Dec 21 and Dec 22 to GitHub when LAPKELLER reconnects (Dec 20 16h GRÁFICO is already on GitHub at dabda370e8497db28b21fc23d7420b8b5983e1bf).
+
+--- Update 2026-12-21 (~20:15 São Paulo time): new reach plan (Rafael approved Trial Reels extras, daily Stories with the day's post, carousel instead of single photo). Generators: /workspace/stage_20261224/stories.py, trial22.py (+ reelkit.py).
+10h story — story.png 1080x1920 for the TESTE carousel: slide 1 reworked vertically, same palette (warm linen #f4ede2 + deep navy #132238 + burnt terracotta #c84b31 + soft sky #d9e6f2), "POST NOVO NO PERFIL" pill, headline, simulated/real cards stacked, CTA "MANDA TESTE NO DIRECT". No stickers. Content kept inside y≈250–1670 (Story safe area).
+trial — TRIAL REEL (Tue extra, shown first to non-followers): WINE (#4a1220) + MINT (#6ee7c5) + SAND (#f6ead8), 15s no-face reel 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s, soft Dm9 ambient bed, mean ≈ -24 dB) + cover.png (frame at 2.4s) + caption.txt.
+  Hook: everyday owner pain — "O vendedor saiu de férias. Os clientes foram junto, no celular dele." No news, no stats. Kraken fix: company WhatsApp where each conversation has a team owner and history stays. CTA keyword FÉRIAS (+ follow @kraken_ia).
