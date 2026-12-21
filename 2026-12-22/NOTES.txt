@@ -1,0 +1,11 @@
+Posts staged for Dec 22 (Tue), on 2026-12-20 (~09:56 São Paulo time). Generators: /workspace/stage_20261222/car22.py (10h) and reel22.py (16h), importing /workspace/stage_20261220/common20.py (DM Serif Display, DM Sans, JetBrains Mono, Space Grotesk, Outfit — all Portuguese accents verified). No Meu Omni UI, no logos, no mascot, no UI screenshots. Small "KRAKEN IA" text mark in corner only.
+
+10h — WARM LINEN (#f4ede2) + DEEP NAVY (#132238) + BURNT TERRACOTTA (#c84b31) + SOFT SKY (#d9e6f2) + WHITE (#ffffff), 4-slide CAROUSEL 1080x1350 (feed-1..4.png).
+  Hook: Eon launches Era (Dec 17, 2026), enterprise simulation platform that creates complete synthetic digital twins of companies (CRM, tickets, chat, files) to test AI agents before touching real customer data. Sources: eon.io/blog/introducing-the-new-era-living-enterprise-simulations-for-ai-agents & X News/posts (17–18/12/2026).
+  Caption style: honest confession / myth-busting ("Vou te falar uma coisa que quase ninguém que vende tecnologia gosta de admitir...") -> owner's real fears -> Eon Era news -> new-salesperson analogy -> Kraken safe testing & guardrails -> CTA keyword TESTE.
+
+16h — DEEP ROYAL PLUM (#1e0e33) + PLAYBOOK PURPLE (#7e29bb) + WARM APRICOT (#ff9f68) + SOFT LILAC (#e8dcf8) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (reel.mp4 h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s, soft Fmaj9 ambient bed) + cover.png 1080x1920 (frame at 2.2s).
+  Hook: Google launches Gemini Helium (Dec 18, 2026), 5 weeks after Gemini Hydrogen — matches top intelligence using over 40% fewer output tokens, cutting live coding costs by up to 30% and running faster. Sources: blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ & @GeminiApp/@GoogleDeepMind on X (18–19/12/2026).
+  Caption style: before/after provocation ("Lembra quando o papo era 'IA boa é coisa de empresa gigante...'?") -> Gemini Helium numbers -> cost of manual repetitive work contrast -> Kraken custom build -> CTA keyword CUSTO.
+
+GitHub push status: staged locally on box (/workspace/kraken-ia-posts/2026-12-22/); LAPKELLER was offline at staging time. Push Dec 21 and Dec 22 to GitHub when LAPKELLER reconnects (Dec 20 16h GRÁFICO is already on GitHub at dabda370e8497db28b21fc23d7420b8b5983e1bf).

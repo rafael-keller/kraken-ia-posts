@@ -1,0 +1,7 @@
+published_at: 2026-12-18 15:50:54 -0300
+media_id: 17930675442448171
+creation_id: 17960070966339674
+permalink: https://www.instagram.com/p/DhGb_P_oGpc/
+media_type: IMAGE
+sha: dabda370e8497db28b21fc23d7420b8b5983e1bf
+image_url: https://raw.githubusercontent.com/rafael-keller/kraken-ia-posts/dabda370e8497db28b21fc23d7420b8b5983e1bf/2026-12-18/16h/feed.png

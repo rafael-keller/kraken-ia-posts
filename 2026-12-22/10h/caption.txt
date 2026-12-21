@@ -1,0 +1,11 @@
+Vou te falar uma coisa que quase ninguém que vende tecnologia gosta de admitir: o medo de colocar IA na empresa faz todo sentido.
+
+Sério mesmo. Todo dono que conversa com a gente chega com a mesma pulga atrás da orelha: "tá, mas e se esse negócio responder um preço errado pro meu cliente? E se prometer prazo que eu não tenho ou bagunçar o cadastro?"
+
+Olha o tamanho desse assunto lá fora: a Eon acabou de lançar a Era, uma plataforma que cria uma cópia inteira da empresa de mentira — CRM, atendimento, chat interno, arquivos — só pro agente de IA treinar e errar lá dentro antes de chegar perto de um cliente real.
+
+E faz muito sentido. Ninguém contrata um vendedor novo e joga ele sozinho no balcão na primeira hora sem mostrar como a casa funciona. Com IA é igual.
+
+Aqui na Kraken a gente nunca liga um agente no susto. A gente constrói o sistema ou a automação em cima da rotina da sua empresa, testa com situações reais do seu dia a dia e coloca trava clara do que ela pode ou não responder sozinha. Se der dúvida, passa pra você.
+
+Tem algum processo aí que você queria tirar das costas, mas trava por medo de dar problema com o cliente? Manda TESTE no direct e me conta qual é.

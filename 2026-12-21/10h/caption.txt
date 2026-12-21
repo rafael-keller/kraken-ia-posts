@@ -1,0 +1,11 @@
+Segunda de manhã, 8h15. Você abre o WhatsApp da empresa e já tem 14 mensagens acumuladas desde sexta à noite. "Oi, tem pra pronta entrega?", "consegue mandar o orçamento?", "que horas vocês abrem?".
+
+Até alguém sentar, tomar café e começar a responder, a conversa já desceu — e metade desse pessoal já fechou com o concorrente.
+
+Agora olha o que aconteceu lá na Coreia do Sul essa semana. No dia 15 de dezembro, o governo colocou no ar o "AI for All", um serviço gratuito de agentes de IA pros 52 milhões de moradores. Em três dias, bateu mais de 2 milhões de usuários por dia. O detalhe que chama atenção não é nem o tamanho: é que a pessoa não precisa entender nada de tecnologia. Ela manda mensagem ou liga, e a IA já emite certidão (mais de 15 mil por dia) e reserva passagem de trem.
+
+Fala a verdade: o seu cliente não quer preencher formulário gigante nem baixar um app novo. Ele quer mandar um "oi" no WhatsApp às 21h30 e ser resolvido na hora.
+
+É exatamente isso que a gente faz na Kraken. A gente constrói o agente de IA ligado no WhatsApp e no sistema da sua empresa, treinado com os seus preços, prazos e jeito de atender. Quando precisa de humano, ele passa a bola com tudo mastigado.
+
+Se o seu WhatsApp vira bagunça toda segunda-feira, manda ATENDIMENTO no direct e me conta quantas mensagens você perdeu essa semana.

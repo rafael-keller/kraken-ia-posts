@@ -1,0 +1,13 @@
+8 pra 1.
+
+Essa foi a conta que a Anthropic divulgou num relatório essa semana: em outubro, eles tinham cerca de 43 mil agentes de IA rodando ao mesmo tempo na plataforma interna deles, pra cerca de 5.300 funcionários. Oito agentes pra cada pessoa.
+
+Aí eu olho pro dia a dia de quase todo dono de empresa que conversa com a gente aqui no Brasil e a conta é exatamente o contrário: é 1 pessoa fazendo 8 funções.
+
+Responde orçamento no WhatsApp, cobra o boleto atrasado, emite nota, confere o estoque, fala com o fornecedor, atualiza a planilha que só ela entende, fecha o caixa e ainda tenta lembrar de postar alguma coisa no Instagram antes de dormir. Quando essa pessoa pega uma gripe ou tira férias, a empresa trava.
+
+Relaxa, ninguém precisa de 43 mil agentes pra resolver isso. Na prática, um agente que responde e qualifica no WhatsApp e uma automação que puxa pedido e cobrança sem ninguém copiar e colar já devolvem horas toda semana pro seu time.
+
+A Kraken constrói essas peças sob medida pro seu negócio — sem curso pra você assistir e sem ferramenta complicada que ninguém usa depois do primeiro mês.
+
+Manda EQUIPE no direct e me diz qual dessas 8 funções você queria tirar das suas costas primeiro.

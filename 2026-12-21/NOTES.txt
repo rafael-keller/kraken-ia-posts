@@ -1,0 +1,11 @@
+Posts staged for Dec 21 (Mon), on 2026-12-18 (~09:55 São Paulo time). Generators: /workspace/stage_20261221/reel21.py (10h) and photo21.py (16h), importing /workspace/stage_20261220/common20.py (Space Grotesk, Plus Jakarta Sans, JetBrains Mono, Caveat Brush, Newsreader, Libre Franklin — all Portuguese accents verified). No Meu Omni UI, no logos, no mascot, no UI screenshots. Small "KRAKEN IA" text mark in corner only.
+
+10h — DEEP TEAL (#0d3b3e) + SEAFOAM MINT (#d7f4ee) + CORAL RED (#e63946) + WARM CREAM (#faf8f2), 15s no-face REEL 1080x1920 (reel.mp4 h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s, soft D-minor9 ambient bed) + cover.png 1080x1920 (frame at 2.4s).
+  Hook: South Korea launches "AI for All" (Dec 15, 2026), free AI agents for ~52 million citizens, >2 million daily users and 1.2M downloads in 3 days; works via phone, SMS, KakaoTalk (15,032 certificates/day, 2,659 KTX bookings/day). Sources: Fortune (2026-12-16) & Asia Business Daily (2026-12-18), trending on X News.
+  Caption style: concrete Monday 8h15 WhatsApp scene -> South Korea "AI for All" contrast -> owner insight -> Kraken custom build -> CTA keyword ATENDIMENTO.
+
+16h — CRISP PAPER WHITE (#fcfbf8) + DEEP EMERALD (#14532d) + PLAYBOOK RED (#d9253f) + WARM STONE (#eeeae1) + CHARCOAL (#1c1c1c), single PHOTO editorial comparison card 1080x1350 (feed.png).
+  Hook: Anthropic Institute report "Evidence from scaling agents at Anthropic" (Dec 16, 2026) — ~43,000 Claude AI agents running simultaneously internally vs ~5,300 human employees (~8-to-1 ratio). Trending on X News ("Anthropic's AI Agents Outnumber Humans 8-to-1").
+  Caption style: blunt 2-word punch ("8 pra 1.") -> Anthropic ratio -> "coisas que todo dono já viveu" 1-person-8-jobs contrast -> Kraken custom build -> CTA keyword EQUIPE.
+
+GitHub push status: staged locally on box (/workspace/kraken-ia-posts/2026-12-21/); LAPKELLER was offline at staging time. Push to GitHub when LAPKELLER reconnects (Dec 18 16h, Dec 19, and Dec 20 are already on GitHub at dabda370e8497db28b21fc23d7420b8b5983e1bf).
