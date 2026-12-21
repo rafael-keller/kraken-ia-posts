@@ -1,0 +1,9 @@
+Posts staged for Dec 23 (Wed), on 2026-12-21 (~09:50 São Paulo time). Generator: /workspace/stage_20261223/gen23.py, importing /workspace/stage_20261220/common20.py (Funnel Display, Manrope, JetBrains Mono, Calistoga, Plus Jakarta Sans — all Portuguese accents verified). No Meu Omni UI, no logos, no mascot, no UI screenshots. Small "KRAKEN IA" text mark in corner only.
+
+10h — WARM BUTTER CREAM (#fff8e7) + COBALT BLUE (#1d4ed8) + SUNFLOWER AMBER (#f59e0b) + INK (#111827), single PHOTO infographic diagram card 1080x1350 (feed.png).
+  Hook: MCP ("USB-C for AI") — trending on X News (2026-12-21, "AI Agents Shift to Production with MCP and Reliable Infrastructure") highlighting standardized tool connectors and the brain/memory/hands/connector analogy.
+  Caption style: direct owner objection ("tá, mas vou ter que jogar fora o sistema que já pago?") -> MCP USB-C explanation -> everyday copy-paste pain -> Kraken custom integration -> CTA keyword INTEGRAR.
+
+16h — COOL SILVER-ICE (#edf2f7) + SLATE (#1e293b) + PLAYBOOK CRIMSON (#d9253f) + SKY CYAN (#0284c7) + WHITE (#ffffff), 4-slide CAROUSEL 1080x1350 (feed-1..4.png).
+  Hook: Thinking Machines Lab (Mira Murati, ex-OpenAI CTO) launches Inkling Interaction (Dec 17, 2026, trending on X News) — multimodal voice/screen AI that researches and generates charts/reports in parallel while talking.
+  Caption style: concrete Wednesday 17h mini-story ("Aí começa a gincana...") -> Inkling Interaction news -> practical WhatsApp/audio business summary built by Kraken -> CTA keyword PAINEL.

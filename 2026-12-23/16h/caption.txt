@@ -1,0 +1,11 @@
+Quarta-feira, 17h. Você só queria saber uma coisa simples: quanto a empresa vendeu essa semana e quantos orçamentos ainda estão abertos.
+
+Aí começa a gincana. Abre a planilha que só uma pessoa sabe mexer, manda áudio pro comercial, olha o extrato no celular, junta tudo de cabeça… e quando vê já passou quase uma hora só pra ter uma resposta básica.
+
+Essa semana a Thinking Machines Lab — empresa da Mira Murati, ex-CTO da OpenAI — apresentou o Inkling Interaction. É uma IA que conversa com você por voz e, enquanto vocês falam, ela já vai pesquisando e montando relatório e gráfico em paralelo no fundo. Tipo ter alguém do lado da mesa que já puxa os números na hora.
+
+Olha, você não precisa esperar tecnologia futurista de laboratório americano pra parar de correr atrás de número na sua empresa.
+
+Hoje já dá pra ter um agente ligado nos seus dados que te responde no WhatsApp — em texto ou áudio — como tá o caixa, o que travou no atendimento ou quais clientes pediram orçamento e ficaram sem resposta. Tudo construído pela Kraken em cima da rotina que você já tem.
+
+Qual é a pergunta sobre a sua empresa que hoje você demora mais tempo pra responder? Escreve PAINEL no direct que eu te mostro como resolver isso.

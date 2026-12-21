@@ -1,0 +1,11 @@
+Toda vez que um dono de empresa pergunta pra gente "tá, mas pra colocar IA aqui eu vou ter que jogar fora o sistema que eu já pago?", a resposta é a mesma: não.
+
+Essa semana o assunto que mais rodou entre quem constrói agentes de IA lá fora foi o MCP — um padrão aberto que a galera já apelidou de "o USB-C da IA". A ideia é simples: em vez de cada ferramenta viver isolada, a IA ganha um conector padrão pra conversar direto com o banco de dados, o financeiro, o sistema de vendas e o atendimento que já existem.
+
+Sabe por que isso importa pra sua empresa?
+
+Porque o problema quase nunca é falta de ferramenta. Você já tem WhatsApp, já tem planilha ou sistema de estoque, já tem onde emite boleto. O que trava é que nada conversa com nada — e sobra pra alguém da equipe ficar copiando e colando informação de uma tela pra outra o dia inteiro.
+
+Na Kraken a gente constrói o agente e a automação ligados direto no que você já usa hoje. Sem te obrigar a migrar tudo do zero e sem inventar moda.
+
+Qual sistema ou planilha aí na sua empresa ainda depende de alguém ficar copiando coisa na mão? Manda INTEGRAR no direct que eu te digo se dá pra conectar.
