@@ -1,0 +1,13 @@
+published_at: 2026-12-22 09:47:42 -0300
+media_id: 18121886998805931
+creation_id: 17960549106339674
+permalink: https://www.instagram.com/p/DhQFlh9kXyo/
+media_type: CAROUSEL_ALBUM
+sha: 05a9fc456e21b14bcbeb36432f2aa515d6dcd778
+children: 17960549004339674,17960549031339674,17960549070339674,17960549088339674
+image_url_1: https://raw.githubusercontent.com/rafael-keller/kraken-ia-posts/05a9fc456e21b14bcbeb36432f2aa515d6dcd778/2026-12-22/10h/feed-1.png
+image_url_2: https://raw.githubusercontent.com/rafael-keller/kraken-ia-posts/05a9fc456e21b14bcbeb36432f2aa515d6dcd778/2026-12-22/10h/feed-2.png
+image_url_3: https://raw.githubusercontent.com/rafael-keller/kraken-ia-posts/05a9fc456e21b14bcbeb36432f2aa515d6dcd778/2026-12-22/10h/feed-3.png
+image_url_4: https://raw.githubusercontent.com/rafael-keller/kraken-ia-posts/05a9fc456e21b14bcbeb36432f2aa515d6dcd778/2026-12-22/10h/feed-4.png
+story_url: https://raw.githubusercontent.com/rafael-keller/kraken-ia-posts/05a9fc456e21b14bcbeb36432f2aa515d6dcd778/2026-12-22/10h/story.png
+story_media_id: 18136482799691712

@@ -1,0 +1,11 @@
+"Prezado cliente, espero que este contato o encontre bem!"
+
+Ninguém aguenta receber mensagem assim no WhatsApp. Na hora o cliente percebe que é texto colado de IA genérica — e já perde a vontade de responder.
+
+Essa semana a Actively lançou o ACT-1, um modelo treinado só com dados reais de vendas. No benchmark SalesBench (275 tarefas reais de comercial, de e-mail a follow-up), ele fez 58,04% e passou na frente de 29 modelos bem maiores e mais caros.
+
+A lição pra quem é dono de empresa é bem direta: IA boa pro seu comercial não é aquela que sabe falar de tudo um pouco. É a que conhece sua tabela de preço, as perguntas chatas que o cliente sempre faz, o prazo real de entrega e o jeito natural que a sua equipe conversa.
+
+Quando a gente monta um agente de atendimento ou vendas na Kraken, ele nasce treinado no seu negócio e ligado nos seus dados — não solto chutando resposta.
+
+Já testou alguma IA no atendimento e achou que ficou artificial demais? Manda COMERCIAL no direct que eu te mostro a diferença na prática.

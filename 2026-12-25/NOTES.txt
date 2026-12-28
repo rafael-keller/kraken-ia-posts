@@ -1,0 +1,9 @@
+Posts staged for Dec 25 (Fri), on 2026-12-23 (~09:55 São Paulo time). Generator: /workspace/stage_20261225/gen25.py (+ reelkit.py, common20.py). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only.
+
+10h — WARM SAND LIGHT (#faf5ee) + DEEP ESPRESSO (#231915) + BURNT RUST (#c2410c) + TEAL (#0d9488) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png + caption.txt.
+  Hook: Stripe Launches Tools for AI Shopping Agents (X News Dec 21-22, 2026) — dashboard filter to track AI agents making real purchases.
+  Angle: owner pain first ("Seu cliente não quer esperar nem 5 minutos pra comprar" + 21h WhatsApp unanswered) -> Stripe news -> Kraken 24h sales/quote agent -> CTA keyword VENDER.
+
+16h — DEEP MIDNIGHT COBALT (#0b162c) + ELECTRIC MINT (#2dd4bf) + CORAL (#f43f5e) + SOFT ICE (#e2e8f0) + WHITE (#ffffff), 4-slide CAROUSEL 1080x1350 (feed-1..4.png) + story.png 1080x1920 ("POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: Actively Launches ACT-1, Top AI for Sales Tasks at Low Cost (X News Dec 22, 2026) — 58.04% on SalesBench across 275 real sales tasks, beating 29 generic models.
+  Angle: humor/contrast ("Prezado cliente, espero que este contato o encontre bem" vs natural WhatsApp reply) -> ACT-1 news -> generic vs context-trained AI -> Kraken custom build -> CTA keyword COMERCIAL.

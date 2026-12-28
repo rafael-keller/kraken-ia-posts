@@ -1,0 +1,11 @@
+Tava vendo uma notícia da Stripe agora pouco e lembrei na hora de uma cena que acontece todo santo dia.
+
+A Stripe acabou de liberar no painel deles um filtro pros lojistas verem compras feitas direto por agentes de IA — tipo o ChatGPT e outros assistentes comprando produto pro cliente sem a pessoa nem abrir dez abas.
+
+Enquanto o mercado lá fora já tá nesse nível de velocidade, aqui no Brasil ainda tem muita empresa perdendo venda boa por um motivo bem simples: o cliente manda "oi, tem? quanto custa?" às 20h, ninguém responde, a conversa desce no WhatsApp e no dia seguinte ele já comprou do concorrente.
+
+E não é culpa da sua equipe. Ninguém dá conta de ficar grudado no celular o dia inteiro, respondendo preço, conferindo estoque e passando prazo um por um.
+
+É exatamente isso que a gente constrói na Kraken: um agente ligado no seu WhatsApp e nos seus preços reais, que atende na hora, tira dúvida, monta o pré-orçamento e entrega a conversa quentinha só pro seu vendedor fechar.
+
+Quantas mensagens de cliente ficam sem resposta aí quando o dia aperta? Manda VENDER no direct que a gente conversa sobre como montar isso pra sua empresa.

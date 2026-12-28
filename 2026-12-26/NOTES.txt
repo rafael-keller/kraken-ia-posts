@@ -1,0 +1,12 @@
+Posts staged for Dec 26 (Sat), on 2026-12-23 (~09:58 São Paulo time). Generator: /workspace/stage_20261226/gen26.py (+ reelkit.py, common20.py). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only.
+
+10h — CRISP PAPER (#f7f4ef) + CHARCOAL INK (#18181b) + PLAYBOOK CRIMSON (#d9253f) + SLATE BLUE (#334155) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png + caption.txt.
+  Hook: Anthropic Task Automation Exposure Index (X News Dec 22, 2026) — 70% customer service tasks and 67% data entry/records tasks assisted by AI.
+  Angle: 3-item list of time-sucking tasks -> Anthropic numbers -> Kraken automation freeing the team -> CTA keyword EQUIPE.
+
+16h — SOFT LILAC CREAM (#f5f0ff) + DEEP EGGPLANT (#2b1047) + PLAYBOOK PURPLE (#7e29bb) + AMBER (#f59e0b) + WHITE (#ffffff), 4-slide CAROUSEL 1080x1350 (feed-1..4.png) + story.png 1080x1920 ("POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: NVIDIA CEO Jensen Huang on No Priors podcast + open-source Nemotron Cascade 3 (X News Dec 21-23, 2026) — shift to smaller, specialized, lower-cost AI.
+  Angle: myth-busting ("IA boa não é só pra empresa gigante") -> Jensen Huang & Nemotron Cascade 3 -> 1 bottleneck solved -> Kraken custom build -> CTA keyword PROJETO.
+
+trial — TRIAL REEL (Sat extra, non-followers): BRIGHT LEMON CREAM (#fefce8) + DEEP SLATE (#0f172a) + PUNCHY ORANGE (#ea580c) + EMERALD (#059669) + WHITE (#ffffff), 15s no-face REEL 1080x1920 + cover.png + caption.txt.
+  Hook: pure business-owner pain — "Você passa 40 minutos montando o orçamento. Manda no WhatsApp... ninguém lembra de cobrar retorno." Shareable ("Manda pro seu sócio"), CTA follow @kraken_ia or DM FOLLOWUP.

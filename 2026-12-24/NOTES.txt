@@ -3,3 +3,15 @@ Staged 2026-12-24 (Thu) Trial Reel on 2026-12-21 (~20:15 São Paulo time). Gener
 trial — TRIAL REEL (Thu extra, shown first to non-followers): KHAKI (#e4e0c4) + OLIVE (#2f3b1c) + BERRY (#9b1d5a) + sticky-note yellow, spreadsheet-grid background, 15s no-face reel 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s, soft Gmaj9 ambient bed, mean ≈ -24 dB) + cover.png (frame at 2.4s) + caption.txt.
   Hook: everyday owner pain — "A planilha que só a Cida entende." No news, no stats. Kraken fix: organized system the whole team can open. CTA keyword CIDA (+ follow @kraken_ia).
   The Thu Dec 24 feed posts are not staged here yet.
+
+--- Update 2026-12-22 (~09:55 São Paulo time): staged Thu Dec 24 feed posts (10h Reel + 16h Carousel + Story). Generator: /workspace/stage_20261224/gen24_feed.py (+ reelkit.py, common20.py). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only.
+
+10h — DEEP FOREST GREEN (#0f2e24) + WARM IVORY (#f6f2e8) + CORAL RED (#d9253f) + SOFT SAGE (#a7d7c5) + GOLD (#eab308), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s, Em9 ambient bed) + cover.png + caption.txt.
+  Hook: Stanford CS329Z free AI Agents Engineering course released on YouTube (19 lectures, 2M+ views, slides & homework; X News Dec 22, 2026).
+  Angle: business-owner pain first ("Você não tem tempo pra fazer curso de 19 aulas de IA") -> Stanford news -> Kraken builds it ready -> CTA keyword PRONTO.
+
+16h — PURE WHITE (#ffffff) + INDIGO (#5c63bf) + VIOLET (#7e29bb) + WARM PEACH (#fff1e6) + INK (#1c1c28), 4-slide CAROUSEL 1080x1350 (feed-1..4.png) + story.png 1080x1920 (slide 1 reworked vertically, "POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: Shopify Shell (unveiled Dec 21, 2026, trending on X News Dec 22, 2026) — AI agents building custom business apps (restaurant host app, workshop ticketing system) from plain-language prompts.
+  Angle: provocation ("Quantas assinaturas de sistema você paga todo mês...") -> Shopify Shell news -> before/after contrast -> Kraken custom build -> CTA keyword SOB MEDIDA.
+
+GitHub push status: staged locally on box (/workspace/kraken-ia-posts/2026-12-24/10h and 16h); LAPKELLER was offline at staging time. Push Dec 24 10h/16h + Dec 22 10h published markers when LAPKELLER reconnects. (Dec 22 16h, Dec 22 trial, Dec 23 10h/16h, and Dec 24 trial are already on GitHub at SHA 05a9fc456e21b14bcbeb36432f2aa515d6dcd778.)

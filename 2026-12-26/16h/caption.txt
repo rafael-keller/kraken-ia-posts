@@ -1,0 +1,9 @@
+Muita gente ainda olha pra IA achando que isso é brinquedo caro de banco ou multinacional com equipe de 50 engenheiros.
+
+Essa semana o Jensen Huang, CEO da NVIDIA, deu uma entrevista falando exatamente o contrário: o futuro não é uma IA colossal tentando saber de tudo. O que tá vencendo agora são modelos menores, bem mais rápidos e especializados em uma tarefa específica — a própria NVIDIA acabou de soltar o Nemotron Cascade 3, aberto, ativando só 3 bilhões de parâmetros por vez e rodando muito mais barato.
+
+Traduzindo pro dia a dia de quem toca uma empresa no Brasil: o custo despencou. Hoje dá pra ter um agente de atendimento, um sistema interno sob medida ou uma automação financeira feita pro seu jeito de trabalhar sem precisar de orçamento de empresa gigante.
+
+Você não precisa virar programador nem comprar cinco assinaturas que ninguém usa direito. Só precisa resolver o gargalo que hoje te faz perder tempo e dinheiro.
+
+Tem alguma ideia de sistema ou automação que você sempre achou que ia custar caro demais pra sua empresa? Manda PROJETO no direct que a gente conversa sem compromisso.

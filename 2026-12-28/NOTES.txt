@@ -1,0 +1,11 @@
+Posts staged for Dec 28 (Mon), on 2026-12-25 (~09:50 São Paulo time). Generator: /workspace/stage_20261228/gen28.py (+ reelkit.py, common20.py). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only.
+
+10h — CLEAN STUDIO SILVER (#f1f5f9) + JET GRAPHITE (#111827) + COBALT INDIGO (#4f46e5) + VIVID CRIMSON (#d9253f) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png + caption.txt.
+  Hook: Factory Acquires CompositeAI to Expand Droids into Full Computer Control (X News Dec 23, 2026) — AI agents clicking and typing across any computer app like a human.
+  Angle: owner pain first ("Ctrl+C no WhatsApp. Alt+Tab pro sistema. Ctrl+V no cadastro.") -> Factory + CompositeAI news -> no need to replace legacy systems -> Kraken custom agents -> CTA keyword COPIAR.
+
+16h — FOREST EMERALD (#062c22) + WARM IVORY (#fbfaf5) + BRIGHT GOLD (#eab308) + SOFT MINT (#6ee7b7) + WHITE (#ffffff), 4-slide CAROUSEL 1080x1350 (feed-1..4.png) + story.png 1080x1920 ("POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: SAP in Exclusive Talks to Buy Pigment for $3 Billion (X News Dec 22, 2026) — AI planning platform for finance, inventory, sales and HR used by Uber and Unilever.
+  Angle: direct provocation ("A SAP tá negociando pagar US$ 3 bilhões numa IA de gestão. E o seu fechamento do mês ainda depende de 3 planilhas?") -> giant vs real business day -> custom right-sized dashboard & automations -> CTA keyword CAIXA.
+
+GitHub push status: staged locally on box (/workspace/kraken-ia-posts/2026-12-28/10h and 16h); LAPKELLER was offline at staging time. Push Dec 24–28 when LAPKELLER reconnects.

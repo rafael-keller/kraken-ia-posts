@@ -1,0 +1,11 @@
+Ctrl+C no WhatsApp, Alt+Tab pro sistema, Ctrl+V no cadastro.
+
+Se eu perguntar hoje na sua empresa, tem pelo menos uma pessoa fazendo exatamente esse exercício o dia inteiro. Copia pedido, cola no ERP, baixa boleto, manda no e-mail, atualiza a planilha… tudo na mão porque um programa não conversa com o outro.
+
+Semana passada a Factory comprou a CompositeAI justamente pra levar os agentes de IA deles pro próximo passo: operar o computador inteiro, clicando e digitando em qualquer sistema na tela igual uma pessoa faria.
+
+O recado disso pra quem é dono de empresa é bem direto: você não precisa esperar o seu sistema antigo ganhar uma versão moderna, nem jogar fora o que já paga, pra começar a tirar trabalho repetitivo da mão da equipe.
+
+Na Kraken a gente constrói automações e agentes sob medida que entram no que você já usa hoje — pro seu time gastar energia atendendo cliente e vendendo, não copiando dado de uma aba pra outra.
+
+Qual é a tarefa de copia e cola que mais consome tempo aí hoje? Manda COPIAR no direct e me conta.

@@ -1,0 +1,11 @@
+Todo mundo tem um conhecido que mandou um vídeo falando "olha, agora a IA faz um sistema inteiro em 5 minutos".
+
+Parece mágica — até você precisar confiar nos números que saem dali.
+
+Essa semana o fundador da Deepnote colocou cinco das principais ferramentas de IA de código pra trabalhar em cima de dados reais de empresa. Foram 250 aplicativos de análise gerados no teste. Sabe quantos entregaram o resultado totalmente certo? Só 17. O resto ficou bonito por fora, com gráfico e tela limpa, mas cheio de erro escondido por dentro.
+
+Na sua empresa, um painel que erra margem ou um orçamento calculado torto custa dinheiro de verdade. IA ajuda demais, mas só quando tem engenharia séria por trás — testada nas regras do seu negócio, conectada no que você já usa e revisada antes de ir pro ar.
+
+Na Kraken, a gente usa IA pra construir rápido, mas entrega sistema, agente e automação que você pode confiar de olho fechado no dia a dia.
+
+Tá pensando em tirar uma ideia do papel sem cair no barato que sai caro? Manda SISTEMA no direct e me conta o que você precisa resolver.

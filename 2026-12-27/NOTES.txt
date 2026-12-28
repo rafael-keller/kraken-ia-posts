@@ -1,0 +1,11 @@
+Posts staged for Dec 27 (Sun), on 2026-12-24 (~09:55 São Paulo time). Generator: /workspace/stage_20261227/gen27.py (+ reelkit.py, common20.py). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only.
+
+10h — DEEP OCEAN TEAL (#0b3b3c) + WARM CHAMPAGNE (#f4efe6) + ELECTRIC LIME (#a3e635) + SOFT CORAL (#fb7185) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png + caption.txt.
+  Hook: Replit Employees Rely on 440 AI Agents Each for Daily Work (X News Dec 24, 2026) — network graph from Replit's president showing 440+ AI agents/employee in the past month, with >1/3 outside tech in sales and customer support.
+  Angle: owner pain first (1 pessoa tentando responder 40 clientes no WhatsApp sozinha) -> Replit numbers -> 1 or 2 well-built agents change the week -> Kraken custom build -> CTA keyword FLUXO.
+
+16h — WARM APRICOT PAPER (#fff4ed) + DEEP BURGUNDY (#4c0519) + ROYAL BLUE (#2563eb) + MUSTARD GOLD (#d97706) + WHITE (#ffffff), 4-slide CAROUSEL 1080x1350 (feed-1..4.png) + story.png 1080x1920 ("POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: AI Coding Agents Build Flawed Data Apps in New Benchmark (X News Dec 23, 2026) — Deepnote founder Jakub Jurovych tested 5 leading AI coding agents (Claude Code, Codex, Gemini CLI, Snowflake Cortex Code, Databricks Genie Code); out of 250 data apps, only 17 delivered fully correct insights.
+  Angle: honest warning ("o barato que sai caro" / painel lindo em 5 minutos com números errados) -> Deepnote 17/250 benchmark -> why DIY breaks on real company data -> Kraken engineering + AI speed -> CTA keyword SISTEMA.
+
+GitHub push status: staged locally on box (/workspace/kraken-ia-posts/2026-12-27/10h and 16h); LAPKELLER was offline at staging time. Push Dec 24–27 when LAPKELLER reconnects.
