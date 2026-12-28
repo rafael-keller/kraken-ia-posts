@@ -1,0 +1,16 @@
+Posts staged for Dec 29 (Tue), on 2026-12-28 (~15:55 São Paulo time). Generators: /workspace/stage_20261229/gen29_10h.py, gen29_16h.py, gen29_trial.py (+ /workspace/stage_20261224/reelkit.py, /workspace/stage_20261220/common20.py; Bricolage Grotesque headlines, Work Sans body, JetBrains Mono labels — Portuguese accents verified visually). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only. Nothing published to Instagram by this staging.
+
+Context: Rafael decided on 28/12 that hooks must be FRESH news (last few days). Hooks below were picked from X News stories updated 27–28/12/2026 and checked against the original sources.
+
+10h — BLUSH ROSE (#fbe7ea) + DEEP WINE (#4a0f24) + PLAYBOOK RED (#d9253f) + SKY (#cfe3f7) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png (frame at 2.6s) + caption.txt.
+  Hook: Amazon in talks with Meta and OpenAI about letting their AI shopping agents into its store (Financial Times report, Fri Dec 25, 2026; X News updated Dec 27, 2026). Amazon currently blocks both companies' agents; no deal announced. Sources: https://x.com/i/trending/2136791962242224503 & https://www.asktraders.com/analysis/amazon-in-talks-with-meta-openai-over-ai-shopping-agents-ft-says/
+  Angle: mini story first (cliente perguntou o preço às 21h40, ninguém respondeu, de manhã comprou de outro) -> news -> quem responde na hora entra na conversa -> Kraken custom atendimento -> CTA keyword BALCÃO.
+  Caption style: mini story opening, conversational.
+
+16h — POWDER SKY (#e6f0fb) + DEEP NAVY (#0f2744) + PLAYBOOK BLUE (#5c63bf) + CORAL (#ff6b57) + WHITE (#ffffff), 5-slide CAROUSEL 1080x1350 (feed-1..5.png) + story.png 1080x1920 (slide 1 reworked vertically, "POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: SemiAnalysis — 228 AI models released worldwide in Q4 2026 up to Dec 15 (avg 3/day), vs 118 in Q3 and 61 in Q2; median parameter count down from 12B (2025) to 2B; 197 of the 228 came from 84 other companies, incl. Cloudflare, Canva, Perplexity, mostly smaller specialized models. Story trending on X News Dec 28, 2026. Sources: https://x.com/i/trending/2137416112543547407 & https://en.theblockbeats.news/flash/385024
+  Angle: list "Coisas que todo dono de empresa já viveu" (relatório "só falta juntar as planilhas", cliente que mandou mensagem no sábado, ideia engavetada por "deve custar uma fortuna") -> 228 models -> smaller/cheaper specialized models -> the shelved idea can come out -> CTA keyword GAVETA.
+  Caption style: numbered list opening.
+
+trial — TRIAL REEL (Tue extra, shown first to non-followers): WARM PEACH (#ffe8d6) + DEEP TEAL (#0f4c5c) + TANGERINE (#f97316) + WHITE (#ffffff), 15s no-face reel 1080x1920 (same specs) + cover.png (frame at 3.2s) + caption.txt.
+  Hook: everyday owner pain — 22h07 cliente manda "oi, tem?", ninguém responde; 22h19 manda pra outra empresa, que responde. No news, no stats (the "2 minutos" is part of the little scene). Shareable ("Manda esse vídeo pro seu sócio"). CTA: follow @kraken_ia or DM OI.

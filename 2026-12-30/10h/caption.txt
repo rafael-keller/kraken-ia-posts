@@ -1,0 +1,11 @@
+Você deixaria um funcionário novo responder seus clientes sem ninguém olhar o que ele escreve?
+
+Provavelmente não. E com um agente de IA no WhatsApp da empresa a dúvida é exatamente a mesma, só que ele responde bem mais rápido.
+
+Olha que curioso: a própria Anthropic, que faz o Claude, deixou dois pesquisadores da METR passarem dois meses lá dentro avaliando como a empresa acompanha os agentes internos dela. O relatório saiu no dia 22. A conclusão que interessa pra quem tem empresa é simples: até numa empresa que vive disso, vigiar o que o agente faz é trabalho sério. Eles apontaram que tentativas bem feitas de passar pelo monitoramento provavelmente não seriam pegas.
+
+Não falo isso pra assustar ninguém. Falo porque tem muita gente vendendo IA como se fosse ligar e esquecer.
+
+Na Kraken a gente monta o agente com limite. Ele responde o que pode responder, e o que envolve desconto, prazo ou promessa passa por uma pessoa da equipe antes de sair. E fica tudo registrado, pra você revisar quando quiser.
+
+O que mais te preocupa em deixar uma IA falar com seu cliente? Manda CONFIA no direct que a gente conversa sobre isso.

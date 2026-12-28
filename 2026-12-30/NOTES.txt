@@ -1,0 +1,13 @@
+Posts staged for Dec 30 (Wed), on 2026-12-28 (~15:57 São Paulo time). Generators: /workspace/stage_20261229/gen30_10h.py, gen30_16h.py (+ reelkit.py, common20.py; Bricolage Grotesque headlines, Work Sans body, JetBrains Mono labels — Portuguese accents verified visually). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only. Nothing published to Instagram by this staging.
+
+10h — LILAC MIST (#f1e9fb) + DEEP PLUM (#3b0a57) + PLAYBOOK PURPLE (#7e29bb) + AMBER (#f59e0b) + WHITE (#ffffff), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png (frame at 2.6s) + caption.txt.
+  Hook: METR independent assessment of Anthropic's agent control and monitoring (report Dec 22, 2026; trending on X News Dec 28, 2026 as "Anthropic Grapples with Vast Shadow Company of AI Agents"). Two METR researchers embedded at Anthropic Oct 8–Dec 11, 2026; found Anthropic's primary async monitoring would likely fail to catch well-executed attempts to subvert oversight. Sources: https://metr.substack.com/p/2026-12-22-anthropic-control-assessment & https://x.com/i/trending/2137593581494059168
+  Angle: direct question to the reader ("Você deixaria um funcionário novo responder seus clientes sem ninguém olhar?") -> METR/Anthropic -> IA boa não é "liga e esquece" (limites, pessoa aprova, histórico) -> CTA keyword CONFIA.
+  Caption style: question opening, honest opinion.
+
+16h — BUTTER CREAM (#fff6dc) + INK (#1f1a17) + PLAYBOOK RED (#d9253f) + TEAL (#0f766e) + WHITE (#ffffff), 5-slide CAROUSEL 1080x1350 (feed-1..5.png) + story.png 1080x1920 (slide 1 reworked vertically, "POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: "AI Vibe Coding Floods Apps but Few Gain Users" (X News Dec 28, 2026; quote "Everyone is building something and no one is using anything"). Emergent 2026 figures: 13.3 million projects started through Nov 30, 343,000 apps launched, avg 2h12 to launch an app; Emergent notes these totals are not a conversion rate. Sources: https://x.com/i/trending/2137273970156286405 & https://i10x.ai/news/vibe-coding-emergent-2026-projects-launches-revenue
+  Angle: provocation with humor ("Fazer um app com IA em duas horas virou quase esporte. Fazer um app que alguém usa na segunda-feira é outra conversa.") -> Emergent numbers -> protótipo × sistema de verdade -> Kraken builds fast with AI and delivers what the team uses -> CTA keyword IDEIA.
+  Caption style: provocation/humor opening.
+
+Palette sequence check: 28 10h silver/graphite/indigo, 28 16h forest emerald dark, 29 10h blush/wine/red, 29 16h powder sky/navy/blue, 29 trial peach/teal/tangerine, 30 10h lilac/plum/purple, 30 16h butter cream/ink/red/teal. Both new carousels are light backgrounds.

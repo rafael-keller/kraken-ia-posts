@@ -1,0 +1,15 @@
+Coisas que todo dono de empresa já viveu:
+
+1. Pedir o relatório e ouvir "tá quase, só falta juntar as planilhas".
+2. Descobrir na segunda que o cliente mandou mensagem no sábado.
+3. Ter uma ideia de sistema e engavetar porque "isso deve custar uma fortuna".
+
+A terceira tá ficando velha.
+
+A SemiAnalysis levantou que só no quarto trimestre deste ano, até 15 de dezembro, saíram 228 modelos de IA no mundo. No trimestre anterior tinham sido 118. E o tamanho típico caiu bastante: a mediana foi de 12 bilhões de parâmetros em 2025 pra 2 bilhões agora. Fora os grandes laboratórios, outras 84 empresas lançaram modelos nesse período, incluindo gente como Cloudflare e Canva, quase sempre modelos menores feitos pra uma tarefa específica.
+
+Sem tecniquês: ficou bem mais acessível ter uma IA boa fazendo uma coisa só, e fazendo direito. Responder cliente, organizar pedido, juntar os números do mês. Nada disso precisa do modelo mais caro do planeta.
+
+Então aquela ideia que você engavetou talvez mereça uma segunda olhada. Na Kraken a gente pega essa ideia e entrega funcionando, do jeito que a sua empresa trabalha.
+
+Qual das três aí em cima mais parece a sua semana? Se for a terceira, escreve GAVETA no direct e me conta qual era a ideia.
