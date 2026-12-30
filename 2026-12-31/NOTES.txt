@@ -1,0 +1,20 @@
+Posts staged for Dec 31 (Thu), on 2026-12-29 (~09:58 São Paulo time). Generators: /workspace/stage_20261231/gen31_10h.py, gen31_16h.py, gen31_trial.py (+ base31.py, /workspace/stage_20261224/reelkit.py, /workspace/stage_20261220/common20.py; 10h DM Serif Display, 16h Funnel Display + Caveat, trial Lilita One; Work Sans body, JetBrains Mono labels — Portuguese accents verified visually). No Meu Omni UI, no mascot; small "KRAKEN IA" text mark in corner only. Nothing published to Instagram or anywhere else by this staging.
+
+Context: hooks picked from X News on 2026-12-29 and checked against the original sources. No statistics used; everyday scenes are illustrative.
+
+10h — WARM SAND (#f3e2c9) + TERRACOTTA (#a83f22) + ESPRESSO (#3c2116) + CREAM (#fff8ed) + MUSTARD (#e9b44c), 15s no-face REEL 1080x1920 (h264 high + aac stereo 128k, 30fps, yuv420p, +faststart, 15.000s) + cover.png (frame at 2.4s) + caption.txt.
+  Hook: Everli Global Holdings, Italian e-grocery technology and fulfillment platform, announced Dec 28, 2026 that it joined Anthropic's Claude Partner Network as the first of several planned AI initiatives. Everli serves grocers that do not want to build or operate this technology themselves. AI integration is planned, not yet described as live. Trending on X News Dec 28, 2026. Sources: https://ir.everli.com/news/everli-joins-anthropic-s-claude-partner-network-to-bring-ai-to-grocery-retailers & https://x.com/Everli/status/2137540189354610927 & https://x.com/i/trending/2137550896426807511
+  Angle: owner pain first (the whole day goes to running the business, and now you're also expected to become an AI expert?) -> Everli news -> before/after of scattered orders -> Kraken builds custom and delivers -> CTA keyword JANEIRO.
+  Caption style: New Year's Eve reflection, empathetic, light humor.
+
+16h — LIGHT MINT (#d9f3e5) + DEEP FOREST (#0d3b2d) + GREEN (#16734f) + SALMON (#ff8f70) + PAPER (#fbfff9), 5-slide CAROUSEL 1080x1350 (feed-1..5.png) + story.png 1080x1920 (slide 1 reworked vertically, "POST NOVO NO PERFIL", no stickers) + caption.txt.
+  Hook: Greg Isenberg shared his "AI agent factories" on X on Dec 27, 2026 (~11:38 São Paulo time), trending on X News Dec 29, 2026. In his sales diagram, one agent researches each company, another finds the right person, another drafts the first message, a judge scores it, and the human approves what gets sent. Verified against the diagrams in the original post. Sources: https://x.com/gregisenberg/status/2137196360676069418 & https://x.com/i/trending/2137169356169859245
+  Angle: farewell letter to 2026 ("Escrevi uma carta de despedida pro 2026.") -> everything went through one person -> Isenberg's divided agent work -> start with one repeated task (daily summary) -> Kraken custom build -> CTA keyword CARTA.
+  Caption style: letter/farewell opening, honest opinion.
+
+trial — TRIAL REEL (Thu extra, shown first to non-followers): BLACK (#101110) + LIME (#c8f135) + OFF-WHITE (#f5f5ed), 15s no-face reel 1080x1920 (same specs) + cover.png (frame at 1.5s) + caption.txt.
+  Hook: everyday owner pain — client booked 14h and didn't show up or warn anyone; empty chair. No news, no stats. Differs from the last 7 days of feed posts and from the 29/12 trial "OI". Kraken builds custom appointment reminders and alerts the team about rescheduling. Shareable ("Encaminha pra quem vive tomando bolo de cliente."). Caption style: short humorous scene. CTA: follow @kraken_ia or DM LEMBRETE.
+
+Palette sequence check: 29 10h blush/wine/red, 29 16h powder sky/navy/blue, 29 trial peach/teal/tangerine, 30 10h lilac/plum/purple, 30 16h butter cream/ink/red/teal, 31 10h sand/terracotta/espresso, 31 16h mint/forest/salmon, 31 trial black/lime. Each new post differs from the previous 4 in palette. Carousel is a light background; no Bebas Neue used.
+
+Staged locally only; no push attempted.
