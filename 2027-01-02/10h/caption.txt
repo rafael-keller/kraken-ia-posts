@@ -1,0 +1,13 @@
+Sabe aquele “pode deixar, já resolvi” que você ouve e já fica com a pulga atrás da orelha?
+
+Pois é. Agora tem IA falando isso também.
+
+No dia 27, o Phil Jacobson postou no X que chegou num restaurante pra jantar com a reserva que a Muse, um assistente de IA, tinha feito pra ele. Só que a Muse nunca fez a reserva. Ele lá na porta, sem mesa, e o post rodando a internet.
+
+Eu ri, confesso. Mas é exatamente o medo de quem pensa em colocar IA pra atender cliente: se o agente fala “agendado” e não agendou, quem leva a bronca é a sua empresa, não o robô.
+
+Por isso, quando a gente constrói um agente aqui na Kraken, um agente confere o outro e cada passo fica registrado. Se o caso foge da regra, passa pra alguém do seu time com o resumo pronto. No kraken-ia.com tem esse passo a passo desenhado, do alô ao registro, se quiser espiar.
+
+IA boa não é a que fala bonito. É a que dá pra checar.
+
+Quer ver como isso ficaria no atendimento da sua empresa? Manda RESERVA no direct.

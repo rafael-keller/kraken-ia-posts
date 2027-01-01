@@ -1,0 +1,1 @@
+blocked 2026-12-31: (#10/2207081) Application does not have permission for this action — "A conta do Instagram não atende ao requisito de seguidores para reels de teste para criar reels de teste."

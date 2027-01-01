@@ -1,0 +1,11 @@
+Pergunta rápida, sem valer nota: qual você acha que é a parte cara de colocar IA na sua empresa?
+
+Muita gente chuta “a IA em si”. Faz sentido, todo dia aparece modelo novo e assinatura cara.
+
+Só que o motor tá ficando barato. No dia 28, a Moonshot, uma empresa chinesa, abriu a API do Kimi K3.2 Flash cobrando 30 centavos de dólar por milhão de tokens de entrada. Token é pedacinho de texto. E um milhão é texto pra caramba.
+
+Então onde mora o trabalho? Em escolher a tarefa certa, ligar a IA no WhatsApp e no sistema que você já usa, conferir o que ela fez e saber a hora de chamar alguém do time. Isso nenhum modelo faz sozinho, por mais barato que seja.
+
+E é justamente essa parte que a gente faz na Kraken. Você não precisa virar especialista em nada disso: a gente constrói e entrega funcionando.
+
+Manda MOTOR no direct e me conta qual tarefa mais te come o dia. Eu te respondo com a minha opinião sincera, mesmo que seja “isso aí não precisa de IA”.

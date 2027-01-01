@@ -1,0 +1,9 @@
+Na primeira segunda-feira depois do Ano-Novo, o telefone não costuma ter dó de ninguém. Tem cliente que tá tentando falar com você desde dezembro, tem fornecedor esperando retorno e tem você, no meio de tudo, tentando lembrar onde deixou a chave da loja.
+
+E muitos clientes ainda caem naquele "digite 1, digite 2". Eu confesso: quando chego no 3, já esqueci por que liguei.
+
+No dia 31 de dezembro, a equipe do Qwen, da Alibaba, lançou o Qwen-Audio-4. É um conjunto de três modelos de IA pra voz. Um deles escuta e fala ao mesmo tempo, e consegue ir fazendo tarefas enquanto a conversa continua. Outro passa fala pra texto em 153 idiomas.
+
+Pra mim, uma voz bonita resolve só um pedaço. Se o cliente liga porque o sofá chegou quebrado, ele quer que alguém encontre o pedido e resolva. É aí que entra o trabalho da Kraken: a gente constrói agentes de voz em português, ligados aos sistemas da sua empresa. O cliente fala do jeito dele, sem menu de opções, e, se a ligação for pra alguém do time, essa pessoa já recebe o resumo.
+
+Hoje, num intervalo, liga pro número da sua própria empresa e presta atenção no que o cliente ouve. Ficou com vontade de mudar alguma coisa? Escreve TECLADO no meu direct e a gente conversa sobre isso.
